@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+*.egg
+
+# Environment variables - NEVER commit secrets
+.env
+*.env
+
+# Database - contains user data, don't commit
+*.db
+*.sqlite
+*.sqlite3
+
+# ML model artifacts (large binary files)
+backend/app/ml/artifacts/*.json
+backend/app/ml/artifacts/*.pkl
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code (optional - keep settings but ignore personal preferences)
+.vscode/launch.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp

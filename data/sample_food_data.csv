@@ -1,0 +1,11 @@
+food_name,category,quantity_kg,org_type,day_of_week,month,is_weekend,is_holiday,avg_covers,surplus_kg
+Biryani,cooked_rice,15,restaurant,5,6,1,0,200,12
+Bread Loaves,bread,8,bakery,1,3,0,0,0,6
+Vegetable Curry,cooked_curry,20,hotel,3,7,0,0,350,18
+Pastries,pastry,5,bakery,6,12,1,1,0,4
+Salad Bowls,salad,10,caterer,4,8,0,0,150,8
+Soup,soup,25,hotel,2,11,0,0,400,20
+Fruit Platter,fruit,12,event,6,5,1,1,500,10
+Sandwiches,sandwich,18,caterer,1,9,0,0,300,15
+Dairy Products,dairy,7,hotel,3,4,0,0,250,5
+Desserts,dessert,9,restaurant,5,10,1,0,180,7
